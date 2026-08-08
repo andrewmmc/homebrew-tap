@@ -10,10 +10,11 @@ Homebrew tap for Andrew's command-line tools.
 
 ## Usage
 
-Tap this repository:
+Tap and trust this repository:
 
 ```bash
 brew tap andrewmmc/tap
+brew trust andrewmmc/tap
 ```
 
 Install `hamta`:
