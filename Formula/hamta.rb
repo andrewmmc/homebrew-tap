@@ -1,8 +1,8 @@
 class Hamta < Formula
   desc "Run commands through a configurable proxy environment"
   homepage "https://github.com/andrewmmc/hamta"
-  url "https://github.com/andrewmmc/hamta/archive/refs/tags/1.1.6.tar.gz"
-  sha256 "020ba3ab7bae1a8bb3de76cf90219bdd0cfecdfb9a9d4071448a792508aade67"
+  url "https://github.com/andrewmmc/hamta/archive/refs/tags/1.3.0.tar.gz"
+  sha256 "35b5d663dbe01475fa7107b1b4cf60ab2a15c68b46ce3dd06415dd3e0838247d"
   license "MIT"
   head "https://github.com/andrewmmc/hamta.git", branch: "master"
 
