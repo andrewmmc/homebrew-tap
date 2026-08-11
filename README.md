@@ -8,6 +8,7 @@ Homebrew tap for Andrew's software.
 |---|---|---|---|
 | `clipwise` | Cask | Transform clipboard text with AI from the menu bar | [andrewmmc/clipwise](https://github.com/andrewmmc/clipwise) |
 | `hamta` | Formula | Run commands through a configurable proxy environment | [andrewmmc/hamta](https://github.com/andrewmmc/hamta) |
+| `roshi` | Cask | Local-first workbench for testing LLM APIs | [andrewmmc/roshi](https://github.com/andrewmmc/roshi) |
 
 ## Usage
 
@@ -30,6 +31,18 @@ Or install it directly without tapping first:
 brew install --cask andrewmmc/tap/clipwise
 ```
 
+Install `roshi`:
+
+```bash
+brew install --cask roshi
+```
+
+Or install it directly without tapping first:
+
+```bash
+brew install --cask andrewmmc/tap/roshi
+```
+
 Install `hamta`:
 
 ```bash
@@ -48,6 +61,7 @@ Upgrade installed packages from this tap:
 brew update
 brew upgrade hamta
 brew upgrade --cask clipwise
+brew upgrade --cask roshi
 ```
 
 Show package information:
@@ -55,6 +69,7 @@ Show package information:
 ```bash
 brew info hamta
 brew info --cask clipwise
+brew info --cask roshi
 ```
 
 Uninstall packages:
@@ -62,6 +77,7 @@ Uninstall packages:
 ```bash
 brew uninstall hamta
 brew uninstall --cask clipwise
+brew uninstall --cask roshi
 ```
 
 Untap this repository:
@@ -75,3 +91,4 @@ brew untap andrewmmc/tap
 - [`andrewmmc/clipwise`](https://github.com/andrewmmc/clipwise) — source repository for the `clipwise` cask.
 - [`andrewmmc/hamta`](https://github.com/andrewmmc/hamta) — source repository for the `hamta` formula.
 - [`andrewmmc/homebrew-tap`](https://github.com/andrewmmc/homebrew-tap) — this Homebrew tap.
+- [`andrewmmc/roshi`](https://github.com/andrewmmc/roshi) — source repository for the `roshi` cask.
