@@ -25,9 +25,10 @@ Install `clipwise`:
 brew install --cask clipwise
 ```
 
-Or install it directly without tapping first:
+Or trust the tap and install it directly without tapping first:
 
 ```bash
+brew trust andrewmmc/tap
 brew install --cask andrewmmc/tap/clipwise
 ```
 
@@ -37,9 +38,10 @@ Install `roshi`:
 brew install --cask roshi
 ```
 
-Or install it directly without tapping first:
+Or trust the tap and install it directly without tapping first:
 
 ```bash
+brew trust andrewmmc/tap
 brew install --cask andrewmmc/tap/roshi
 ```
 
@@ -49,9 +51,10 @@ Install `hamta`:
 brew install hamta
 ```
 
-Or install it directly without tapping first:
+Or trust the tap and install it directly without tapping first:
 
 ```bash
+brew trust andrewmmc/tap
 brew install andrewmmc/tap/hamta
 ```
 
